@@ -1,0 +1,36 @@
+body {
+  font: 1.2em / 1.5 sans-serif;
+  max-width: 500px;
+  margin: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  padding: 0.5em;
+  border: 5px solid #cccccc;
+}
+
+.target {
+  width: 150px;
+  height: 150px;
+  border-radius: 5px;
+  background-color: #663398;
+  padding: 1em;
+  color: white;
+}
+
+.container {
+  /* Add styles here */
+  position: relative;
+}
+
+.target {
+  /* Add styles here */
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: -1;
+}
